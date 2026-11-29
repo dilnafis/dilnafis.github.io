@@ -10,7 +10,7 @@ title: ""
 **Part-time Lecturer**
 
 - **Microeconomics**  
-  Scheduled for Fall 2026
+  Fall 2026
 
 **Teaching Assistant**
 
